@@ -1,6 +1,6 @@
 # Block PopPop 개인정보처리방침 (한국어)
 
-**시행일: 2026-07-14 · 최종 개정일: 2026-10-31**
+**시행일: 2026-07-14 · 최종 개정일: 2026-11-02**
 
 solmiir(이하 "개발자")는 Block PopPop(이하 "앱", Google Play Android 앱 `com.casualgamefactory.blockpoppop` 및 토스 미니앱 `block-pop`) 이용자의
 개인정보를 중요시하며, 「개인정보 보호법」 등 관련 법령을 준수합니다.
@@ -61,13 +61,14 @@ Google Play 버전의 앱은 1.0.18부터 Google의 Firebase 애널리틱스로 
 
 - 앱이 보내는 이벤트: 첫 줄 소거와 그때까지 걸린 시간, 게임 종료 시 점수와 소거한 줄 수, 광고 노출·보상 지급과 광고 위치, 데일리 챌린지 완료 시 점수와 목표, 보드 전체 클리어
 - Firebase SDK가 자동으로 처리하는 정보: 최초 실행, 앱 인스턴스 ID, 광고 ID(Android 설정에서 재설정·삭제 가능), 기기 모델·OS 버전·언어, 앱 버전, 세션 시작과 이용 시간, IP 주소로 추정한 대략적 위치(국가·도시 수준)
+- 인앱 구매를 하면 Firebase SDK가 구매 이벤트(상품 ID, 상품명, 가격 등)를 자동으로 수집해 구매 통계에 씁니다. 카드번호 같은 결제 수단 정보는 포함되지 않습니다(§1.7).
 - 개발자는 이벤트에 이름, 이메일, 연락처, Play 게임즈 플레이어 ID 같은 직접 식별 정보를 넣지 않습니다.
 - 데이터는 Google이 Firebase 약관과 Google 개인정보처리방침에 따라 처리하며, 개발자는 집계된 통계를 봅니다.
 - 토스 미니앱 버전에는 Firebase가 포함되지 않습니다.
 
 ### 1.7 인앱 구매 (Google Play 결제)
 
-앱은 선택형 인앱 구매(광고 제거, 코인 묶음 등)를 Google Play 결제(Google Play Billing)로 제공합니다. 결제는 전적으로 Google Play가 처리하며, 개발자는 카드번호 등 결제 수단 정보를 받지 않고 저장하지도 않습니다. 앱은 구매 상태와 주문 기록(주문·거래 ID, 상품 ID, 처리 상태, 시각)을 **기기 안에만** 저장하며, 이 기록은 구매한 항목을 지급하고, 같은 구매의 중복 지급을 막고, 구매 복원을 처리하는 데에만 사용합니다. 앱은 Google Play가 서명한 구매 정보를 기기에서 서명 검증합니다. 환불과 구매 관리는 Google Play(Play 스토어 앱의 결제 및 정기 결제 메뉴)를 통해 이루어집니다. 기기 내 구매 기록은 앱을 삭제하거나 앱 데이터를 지울 때까지 기기에 남습니다.
+앱은 선택형 인앱 구매(광고 제거, 코인 묶음 등)를 Google Play 결제(Google Play Billing)로 제공합니다. 결제는 전적으로 Google Play가 처리하며, 개발자는 카드번호 등 결제 수단 정보를 받지 않고 저장하지도 않습니다. 앱은 구매 상태와 주문 기록(주문·거래 ID, 상품 ID, 처리 상태, 시각)을 **기기 안에만** 저장하며, 이 기록은 구매한 항목을 지급하고, 같은 구매의 중복 지급을 막고, 구매 복원을 처리하는 데에만 사용합니다. 이와 별도로 Google Play 버전에서는 Firebase 애널리틱스가 구매 통계를 위해 구매 이벤트(상품 ID, 상품명, 가격 등)를 수집합니다(§1.6). 앱은 Google Play가 서명한 구매 정보를 기기에서 서명 검증합니다. 환불과 구매 관리는 Google Play(Play 스토어 앱의 결제 및 정기 결제 메뉴)를 통해 이루어집니다. 기기 내 구매 기록은 앱을 삭제하거나 앱 데이터를 지울 때까지 기기에 남습니다.
 
 ### 1.8 Google Play 게임즈 서비스 (랭킹, Google Play 버전)
 
@@ -134,7 +135,7 @@ Google의 광고 데이터 사용 방식: https://policies.google.com/technologi
 
 # Block PopPop Privacy Policy (English)
 
-**Effective date: 2026-07-14 · Last revised: 2026-10-31**
+**Effective date: 2026-07-14 · Last revised: 2026-11-02**
 
 solmiir ("we", "the developer") operates the Block PopPop mobile application
 ("the App", including the Google Play Android app `com.casualgamefactory.blockpoppop` and Toss mini-app `block-pop`). This page informs you of our policies
@@ -188,13 +189,14 @@ From version 1.0.18, the Google Play version of the App uses Google's Firebase A
 
 - Events the App sends: first line clear and the time it took, game-over score and lines cleared, ad impressions and rewards with the ad placement, daily-challenge completion with score and target, and full-board clears
 - Information the Firebase SDK handles automatically: first launch, app instance ID, advertising ID (you can reset or delete it in Android settings), device model, OS version and language, app version, session start and engagement time, and approximate location (country or city level) estimated from the IP address
+- When you make an in-app purchase, the Firebase SDK automatically collects a purchase event (product ID, product name, price and similar) for purchase statistics. It does not include payment details such as card numbers (§1.7).
 - We do not add direct identifiers such as names, email addresses, contact details or Play Games player IDs to these events.
 - Google processes this data under the Firebase terms and the Google Privacy Policy; we see aggregated statistics.
 - The Toss mini-app version does not include Firebase.
 
 ### 1.7 In-App Purchases (Google Play Billing)
 
-The App offers optional in-app purchases (for example removing ads or coin packs) through Google Play Billing. Google Play processes every payment; the developer does not receive or store card numbers or other payment details. The App stores purchase state and an order record (order/transaction ID, product ID, status, timestamps) **only on your device**, and uses it solely to deliver purchased items, prevent the same purchase from being delivered twice, and restore purchases. The App verifies the Google Play purchase signature on the device. Refunds and purchase management are handled through Google Play (the Payments & subscriptions menu of the Play Store app). Purchase records on your device remain until you uninstall the App or clear its data.
+The App offers optional in-app purchases (for example removing ads or coin packs) through Google Play Billing. Google Play processes every payment; the developer does not receive or store card numbers or other payment details. The App stores purchase state and an order record (order/transaction ID, product ID, status, timestamps) **only on your device**, and uses it solely to deliver purchased items, prevent the same purchase from being delivered twice, and restore purchases. Separately, in the Google Play version Firebase Analytics collects a purchase event (product ID, product name, price and similar) for purchase statistics (§1.6). The App verifies the Google Play purchase signature on the device. Refunds and purchase management are handled through Google Play (the Payments & subscriptions menu of the Play Store app). Purchase records on your device remain until you uninstall the App or clear its data.
 
 ### 1.8 Google Play Games Services (Rankings, Google Play version)
 
