@@ -1,6 +1,6 @@
 # Block PopPop 개인정보처리방침 (한국어)
 
-**시행일: 2026-07-14 · 최종 개정일: 2026-11-02**
+**시행일: 2026-07-14 · 최종 개정일: 2026-11-04**
 
 solmiir(이하 "개발자")는 Block PopPop(이하 "앱", Google Play Android 앱 `com.casualgamefactory.blockpoppop` 및 토스 미니앱 `block-pop`) 이용자의
 개인정보를 중요시하며, 「개인정보 보호법」 등 관련 법령을 준수합니다.
@@ -59,7 +59,7 @@ solmiir(이하 "개발자")는 Block PopPop(이하 "앱", Google Play Android �
 
 Google Play 버전의 앱은 1.0.18부터 Google의 Firebase 애널리틱스로 앱 이용 통계를 수집합니다. 다음 날·7일 뒤 다시 실행하는 비율, 게임 난이도, 광고 노출 빈도가 적절한지 확인하는 데 사용합니다.
 
-- 앱이 보내는 이벤트: 첫 줄 소거와 그때까지 걸린 시간, 게임 종료 시 점수와 소거한 줄 수, 광고 노출·보상 지급과 광고 위치, 데일리 챌린지 완료 시 점수와 목표, 보드 전체 클리어
+- 앱이 보내는 이벤트: 첫 줄 소거와 그때까지 걸린 시간, 게임 종료 시 점수와 소거한 줄 수, 광고 노출·보상 지급과 광고 위치, 데일리 챌린지 완료 시 점수와 목표, 보드 전체 클리어, 그리고 재방문 관련 게임 이벤트(연속 출석 보상 수령 시 연속 일수·지급 코인·아이템, 보호권 사용과 연속 기록 초기화 시 이전 연속 일수, 일일 미션 완료 시 미션 이름·난이도·코인, 홈 화면 타일 탭, 테마 발견과 수집 보상 시 개수·코인). 이 이벤트에는 게임 수치만 담기며 개인정보는 포함되지 않습니다.
 - Firebase SDK가 자동으로 처리하는 정보: 최초 실행, 앱 인스턴스 ID, 광고 ID(Android 설정에서 재설정·삭제 가능), 기기 모델·OS 버전·언어, 앱 버전, 세션 시작과 이용 시간, IP 주소로 추정한 대략적 위치(국가·도시 수준)
 - 인앱 구매를 하면 Firebase SDK가 구매 이벤트(상품 ID, 상품명, 가격 등)를 자동으로 수집해 구매 통계에 씁니다. 카드번호 같은 결제 수단 정보는 포함되지 않습니다(§1.7).
 - 개발자는 이벤트에 이름, 이메일, 연락처, Play 게임즈 플레이어 ID 같은 직접 식별 정보를 넣지 않습니다.
@@ -135,7 +135,7 @@ Google의 광고 데이터 사용 방식: https://policies.google.com/technologi
 
 # Block PopPop Privacy Policy (English)
 
-**Effective date: 2026-07-14 · Last revised: 2026-11-02**
+**Effective date: 2026-07-14 · Last revised: 2026-11-04**
 
 solmiir ("we", "the developer") operates the Block PopPop mobile application
 ("the App", including the Google Play Android app `com.casualgamefactory.blockpoppop` and Toss mini-app `block-pop`). This page informs you of our policies
@@ -187,7 +187,7 @@ The App uses the official Android Mobile Notifications package to post scheduled
 
 From version 1.0.18, the Google Play version of the App uses Google's Firebase Analytics to collect usage statistics. We use them to see how many players come back the next day or a week later, and to check that difficulty and ad frequency feel right.
 
-- Events the App sends: first line clear and the time it took, game-over score and lines cleared, ad impressions and rewards with the ad placement, daily-challenge completion with score and target, and full-board clears
+- Events the App sends: first line clear and the time it took, game-over score and lines cleared, ad impressions and rewards with the ad placement, daily-challenge completion with score and target, full-board clears, and retention gameplay events (daily streak reward claims with the streak day, coins and item granted, streak shield use and streak resets with the previous streak length, daily mission completions with mission name, tier and coins, taps on the home screen tiles, and theme discoveries and collection milestones with the count and coins). These events contain gameplay values only and no personal data.
 - Information the Firebase SDK handles automatically: first launch, app instance ID, advertising ID (you can reset or delete it in Android settings), device model, OS version and language, app version, session start and engagement time, and approximate location (country or city level) estimated from the IP address
 - When you make an in-app purchase, the Firebase SDK automatically collects a purchase event (product ID, product name, price and similar) for purchase statistics. It does not include payment details such as card numbers (§1.7).
 - We do not add direct identifiers such as names, email addresses, contact details or Play Games player IDs to these events.
